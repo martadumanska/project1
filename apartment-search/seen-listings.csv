@@ -46,3 +46,19 @@ first_seen,source,address,area,type,size_m2,rent_sek,move_in,lease_end,tier,scor
 2026-11-23,Bofrid,Mjölnerbacken 24,Sundbyberg (Rissne),apartment,47,12000,asap,2027-01-01,B,,https://bofrid.se/hyra-lagenhet/stockholms-lan/sundbyberg/rissne/mjolnerbacken-2a-47kvm-lagenhet-2512031420,removed (available only until 1 Jan 2027)
 2026-11-23,Qasa,Förvaltarvägen,Solna,room,9,5085,2026-11-13,open-ended,A,,https://qasa.com/se/sv/find-home?searchAreas=Solna_kommun%7E%7Ese,removed (move-in date passed)
 2026-11-23,BostadsPortal,Kista (street not stated),Kista,apartment,20,8609,2027-01-01,open-ended,C,,https://bostadsportal.se/hyra-l%C3%A4genhet/sundbyberg/20m2-1-rok-id-6773330,removed (marked as let)
+2026-11-30,BostadsPortal,Bergstigen,Solna (Råsunda),apartment,61,7837,2027-01-01,open-ended (may be shorter),A,83,https://bostadsportal.se/hyra-l%C3%A4genhet/solna/61m2-2-rok-id-6792202,new (unverified; possibly temporary contract)
+2026-11-30,Qasa,Lötsjövägen (15 m2 flat),Sundbyberg,apartment,15,7416,2027-01-01,open-ended,B,82,https://qasa.com/se/sv/find-home?homeTypes=apartment&searchAreas=Sundbyberg%7E%7Ese,new
+2026-11-30,KI staff portal,Stadshagen studio,Kungsholmen (Stadshagen),apartment,22,7500,2026-12,,A,73,https://staff.ki.se/housing-for-rent,new (private sublet)
+2026-11-30,BostadsPortal,Hässelby/Vällingby (street not stated),Hässelby-Vällingby,apartment,35,7563,2027-01-01,open-ended,C,58,https://bostadsportal.se/hyra-l%C3%A4genhet/sundbyberg/35m2-1-rok-id-6795304,new (batch may be closed)
+2026-11-30,BostadsPortal,Jyllandsgatan,Kista,apartment,15,7036,2027-01-01,,C,55,https://bostadsportal.se/hyra-l%C3%A4genhet/sundbyberg/15m2-1-rok-id-6619868,new
+2026-11-30,BostadsPortal,Krällingegränd,Tensta,apartment,30,3452,2027-01-01,,C,55,https://bostadsportal.se/hyra-l%C3%A4genhet/sundbyberg/30m2-1-rok-id-6795292,new (price far below market)
+2026-11-30,Qasa,Kungshamravägen,Solna (Kungshamra),room,,6145,2027-01-15,open-ended,B,83,https://qasa.com/se/sv/find-home?searchAreas=Solna_kommun%7E%7Ese,new (student-housing sublet: check approval)
+2026-11-30,Qasa,Rådjursstigen,Solna,room,12,,2027-01-15,open-ended,A,,https://qasa.com/se/sv/find-home?searchAreas=Solna_kommun%7E%7Ese,new (rent not stated)
+2026-11-30,KI staff portal / Qasa,"Gamla Råsunda (29 m2, from 20 Dec)",Solna,apartment,29,12184,2026-12-20,long-term,A,over-budget,https://staff.ki.se/housing-for-rent,over-budget
+2026-11-30,BostadsPortal,Kvarngatan (3 rum),Sundbyberg (Ursvik),apartment,54,12345,2027-01-01,,B,over-budget,https://bostadsportal.se/hyra-l%C3%A4genhet/sundbyberg/54m2-3-rok-id-6795283,over-budget (batch may be closed)
+2026-11-30,KI staff portal / Qasa,Ekensbergsvägen (Gamla Råsunda),Solna,apartment,29,12600,2027-02-01,1 year + extension,A,date-miss,https://staff.ki.se/housing-for-rent,date-miss (fits SSSB end date; rent unclear 7500 vs 12600)
+2026-11-30,KI staff portal,Äppelviken basement flat,Bromma,apartment,,,2027-02-01,1 year + extension,C,date-miss,https://staff.ki.se/housing-for-rent,date-miss (rent not stated)
+2026-11-30,BostadsPortal,Kvarngatan 62,Sundbyberg (Ursvik),apartment,25,8770,2027-01-01,open-ended,B,,https://bostadsportal.se/hyra-l%C3%A4genhet/sundbyberg/25m2-1-rok-id-6795287,removed (application deadline 14 Oct passed)
+2026-11-30,BostadsPortal,Skytteholmsvägen 39 B,Solna,apartment,51,9628,2027-01-01,,A,,https://bostadsportal.se/en/rental-properties/solna/,removed (application deadline 29 Nov passed)
+2026-11-30,Qasa,Lötsjövägen 2A (first-hand),Sundbyberg,apartment,46,6981,2026-11-01,open-ended,B,,https://qasa.com/se/sv/find-home?searchAreas=Sundbybergs%7E%7Ese,removed (start date passed; ask if still open)
+2026-11-30,Qasa,Odenplan room,Vasastan,room,14,9200,2026-11-24,2027-11-30,A,,https://qasa.com/se/sv/find-home?searchAreas=Odenplan%7E%7Ese,removed (start date passed)
